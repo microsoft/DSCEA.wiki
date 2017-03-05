@@ -1,4 +1,5 @@
-# Desired State Configuration Environment Analyzer (DSCEA)
+# DSCEA
+# Desired State Configuration Environment Analyzer
 
 DSCEA documentation can be found at https://microsoft.github.io/DSCEA
 
